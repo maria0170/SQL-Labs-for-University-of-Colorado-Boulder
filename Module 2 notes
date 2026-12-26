@@ -2,4 +2,10 @@ select productid, productname, discontinued
 from products 
 where discontinued = '0'; 
 
-<h2 style="color: #ff0000;">Hello World!</h2>
+✨ so here they have not been discontinued 
+
+select productid, productname, discontinued 
+from products 
+where discontinued = '1'; 
+
+✨ have been discontinued
