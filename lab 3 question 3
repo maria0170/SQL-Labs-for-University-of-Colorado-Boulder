@@ -5,6 +5,7 @@ and hire date for all employees hired in 1993
 
 */ 
 
-33
-
+select concat(employeeid, ' ', firstname, ' ', lastname) as "Employee", hiredate
+from employees
+where extract(year from hiredate) = 1993; 
 
