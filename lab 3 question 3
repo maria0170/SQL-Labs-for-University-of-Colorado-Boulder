@@ -9,3 +9,8 @@ select concat(employeeid, ' ', firstname, ' ', lastname) as "Employee", hiredate
 from employees
 where extract(year from hiredate) = 1993; 
 
+solution: 
+
+SELECT EmployeeID, Firstname || ' ' || Lastname as "employee", hiredate 
+	FROM employees 
+	WHERE Date_part('year', hiredate) = 1993; 
