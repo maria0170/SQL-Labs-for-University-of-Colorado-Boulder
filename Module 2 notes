@@ -15,3 +15,15 @@ set discontinued = NULL
 where discontinued = '0';
 
 ✨ updates all 69 
+
+select productid, productname, discontinued 
+from products 
+where discontinued is NULL; 
+
+✨ see all the updated null values 
+
+select productid, productname, discontinued 
+from products 
+where discontinued is not  NULL; 
+
+✨ see all the 8 values with 1 in the discontinued 
