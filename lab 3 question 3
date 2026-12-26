@@ -1,5 +1,8 @@
 /* 
 
-
+List the employeeid, firstname + lastname concatenated as ‘employee’, 
+and hire date for all employees hired in 1993  
 
 */ 
+
+
