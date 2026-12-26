@@ -2,4 +2,4 @@ select productid, productname, discontinued
 from products 
 where discontinued = '0'; 
 
-<span style="color:red">This text is red!</span>
+<h2 style="color: #ff0000;">Hello World!</h2>
