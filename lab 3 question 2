@@ -5,3 +5,8 @@ Run a query to calculate your age as of today
 select age(cast('2006-04-17' as date));
 
 select age(date '2006-04-17'); 
+
+
+solutions : 
+
+SELECT cast (age(now(),'2010-09-08')as text);
