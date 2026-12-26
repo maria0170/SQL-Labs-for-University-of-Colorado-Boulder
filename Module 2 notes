@@ -9,3 +9,9 @@ from products
 where discontinued = '1'; 
 
 ✨ have been discontinued
+
+update products
+set discontinued = NULL
+where discontinued = '0';
+
+✨ updates all 69 
